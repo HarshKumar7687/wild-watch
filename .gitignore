@@ -1,0 +1,90 @@
+# Dependencies
+node_modules/
+.pnp/
+.pnp.js
+
+# Build outputs
+dist/
+dist-ssr/
+build/
+out/
+
+# Environment variables & secrets (keep .env.example tracked)
+.env
+.env.*
+!.env.example
+*.env
+!*.env.example
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# Runtime, caches & temp files
+.vite/
+.cache/
+.parcel-cache/
+.eslintcache
+.stylelintcache
+*.pid
+*.seed
+*.pid.lock
+*.tmp
+*.temp
+tmp/
+temp/
+
+# Testing & coverage
+coverage/
+.nyc_output/
+test-results/
+playwright-report/
+
+# Local optional wildlife video clips (keep README.md tracked)
+client/public/videos/*.mp4
+client/public/videos/*.webm
+client/public/videos/*.mov
+client/public/videos/*.mkv
+client/public/videos/*.avi
+
+# Local database files / dumps
+*.sqlite
+*.sqlite3
+dump/
+mongodb-data/
+
+# Certificates & local keys
+*.pem
+*.key
+*.crt
+
+# Editors & IDEs
+.vscode/*
+!.vscode/extensions.json
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+*~
+
+# OS metadata
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+Thumbs.db
+Thumbs.db:encryptable
+ehthumbs.db
+ehthumbs_vista.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# Optional local overrides
+*.local
